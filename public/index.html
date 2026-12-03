@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reportes de la Comunidad</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <header>
+    <h1>Sistema Digital de Reporte de Problemas de la Comunidad</h1>
+    <p>Ayúdanos a cuidar el ambiente de nuestro barrio.</p>
+  </header>
+  <main>
+    <section>
+      <h2>Nuevo reporte</h2>
+      <form id="formulario">
+        <label>Tu nombre <input name="nombre" maxlength="100" required></label>
+        <label>Tipo de problema
+          <select name="tipo" required>
+            <option value="BASURA">Basura acumulada</option>
+            <option value="AGUA">Contaminación del agua</option>
+            <option value="AIRE">Contaminación del aire</option>
+            <option value="RUIDO">Ruido excesivo</option>
+            <option value="DEFORESTACION">Tala de árboles</option>
+            <option value="OTRO">Otro</option>
+          </select>
+        </label>
+        <label>Ubicación <input name="ubicacion" maxlength="200" required></label>
+        <label>Descripción <textarea name="descripcion" rows="4" maxlength="1000" required></textarea></label>
+        <button>Enviar reporte</button>
+        <p id="aviso" role="status"></p>
+      </form>
+    </section>
+    <section>
+      <h2>Reportes registrados</h2>
+      <p id="resumen"></p>
+      <div id="lista"></div>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

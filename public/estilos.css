@@ -1,0 +1,13 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #f2f6f1; color: #1d2b1f; }
+header { background: #1f6b3a; color: #fff; padding: 24px 16px; text-align: center; }
+h1 { margin: 0; font-size: 1.6rem; }
+main { max-width: 1000px; margin: 24px auto; padding: 0 16px; display: grid; gap: 24px;
+       grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr)); align-items: start; }
+section, article { background: #fff; border-radius: 10px; padding: 16px; box-shadow: 0 1px 4px #0002; }
+article { margin-top: 12px; border-left: 5px solid #1f6b3a; overflow-wrap: anywhere; }
+label { display: block; margin-bottom: 12px; font-weight: 600; }
+input, select, textarea { width: 100%; margin-top: 4px; padding: 8px; font: inherit;
+                          border: 1px solid #b8c7b9; border-radius: 6px; }
+button { background: #1f6b3a; color: #fff; border: 0; border-radius: 6px; padding: 10px 16px; cursor: pointer; }
+small { color: #55655a; }
